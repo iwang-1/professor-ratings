@@ -1,6 +1,6 @@
 # Professor Rating Prediction
 
-[![CI](https://github.com/iwang-1/professor-rating-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/professor-rating-prediction/actions/workflows/ci.yml)
+[![CI](https://github.com/iwang-1/professor-ratings/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/professor-ratings/actions/workflows/ci.yml)
 
 Predicting a professor's average star rating on [PlanetTerp](https://planetterp.com/) from the **text of
 their reviews only** — the star ratings are never used as features.
